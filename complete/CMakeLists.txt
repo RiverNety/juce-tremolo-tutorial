@@ -69,9 +69,9 @@ juce_add_plugin(
   VERSION
     0.0.0 # 0 forces AU hosts to always refresh
   COMPANY_NAME
-    "WolfSound"
+    "RiverNet"
   PLUGIN_MANUFACTURER_CODE
-    Wfsd
+    Rvnt
   PLUGIN_CODE
     Trcp
   FORMATS
